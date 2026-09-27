@@ -1,6 +1,6 @@
 # Anonymous rebuttal supplement
 
-This addendum collects the existing and added evidence for the reviewer response. Start with [CLAIM_EVIDENCE_INDEX.md](CLAIM_EVIDENCE_INDEX.md) for the question-by-question file map, supported numbers and remaining qualifications. Model outputs and sampling/statistical audits are preserved; H1 and motivation annotation result tables are intentionally omitted from this package version.
+This addendum collects the existing and added evidence for the reviewer response. Start with Claim-to-evidence index for the question-by-question file map, supported numbers and remaining qualifications. Model outputs and sampling/statistical audits are preserved; H1 and motivation annotation result tables are intentionally omitted from this package version.
 
 ## Contents
 
