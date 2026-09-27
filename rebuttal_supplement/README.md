@@ -29,7 +29,6 @@ This index is the audit map for the pasted rebuttal. Numbers marked as aggregate
 | H1 annotation agreement and review reasons | `annotation/data/h1_category_agreement_*`, `h1_category_review_suggested_changes.csv`, `annotation/README.md` | 938/1,003 comparable pairs = 93.52%, κ=.9227; 938/1,012 = 92.69% full-cohort coverage with a recorded agreement. |
 | Motivation annotation | `annotation/data/motivation_random100_paired_labels.csv`, `h3_random100_manual_cohens_kappa.csv`, `motivation_batch_audits/` | 95/100 and 92/100; no third annotator or blinded duplicate procedure is claimed. |
 | SHAP feature ordering | `results/rq3_shap/` | Full-history 1,012-project explanatory model (334/678), separate from temporal RQ3; SHAP values have no hypothesis-test p-values. |
-| Cox output | `results/statistical_inference/cox/` | Archived original full-history inference; not used to replace the revised prospective RQ3 classifier. |
 
 
 ## Prediction scope
