@@ -7,16 +7,11 @@ This addendum collects the existing and added evidence for the reviewer response
 | Folder | Materials |
 |---|---|
 | `data/rq3_temporal_landmark/` | 12/24/36-month features, corrected labels, feature list and temporal/identity audits |
-| `results/rq3_temporal_landmark/` | All model scores, fold/company compositions, fold scores, OOF predictions, leave-one-company-out predictions, company metrics and bootstrap intervals |
 | `data/sampling/` | Candidate/group audits, 980 automatic and 108 manual lists, 23 review decisions and nine additions |
 | `annotation/` | Prompt copies, model-setting references, and model-call scripts; annotation result tables are omitted |
 | `data/h3/`, `results/h3/` | Revised dominance-share Mann–Whitney evidence |
 | `data/h4/`, `results/h4/` | Original, early and annualized collaboration analyses, with separate definitions |
-| `results/outcome_sensitivity/` | Author-reported threshold/maintenance aggregates, successor scenarios and exact label transitions |
-| `results/rq3_shap/` | Original full-history HistGB SHAP values, rankings and figures; separate from early prediction |
-| `results/statistical_inference/cox/`, `results/h5/` | Clearly labeled original analysis snapshots; not revised temporal evidence |
 | `scripts/` | Anonymized source snapshots, including selection, feature building and model fitting |
-| `metadata/` | Settings, manifests and complete file checksums |
 
 ## Prediction scope
 
