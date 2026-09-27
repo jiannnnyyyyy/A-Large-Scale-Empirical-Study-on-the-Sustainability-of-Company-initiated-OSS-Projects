@@ -1,0 +1,24 @@
+change_type,project_group,old_name,new_name,reason
+replace_or_add_main_repo,Google::bazel,bazelbuild/continuous-integration,bazelbuild/bazel,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Google::chromium,chromium/requestautocomplete-magento-extension,chromium/chromium,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Google::firebase,firebase/firebase-tools,firebase/firebase-js-sdk,Manual replacement: selected Firebase JavaScript SDK as the representative SDK repository rather than firebase-tools CLI.
+replace_or_add_main_repo,Google::google-vim-plugins,google/vimdoc,google/vim-codefmt,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Google::grpc,grpc/grpc-go,grpc/grpc,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Google::polymer,polymer/tools,polymer/polymer,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,JetBrains::kotlin,kotlin/kotlin-eclipse,kotlin/kotlin,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Oracle::graalvm,graalvm/simplelanguage,oracle/graal,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,RedHat::keycloak,keycloak/keycloak-nodejs-connect,keycloak/keycloak,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,RedHat::patternfly,patternfly/patternfly-org,patternfly/patternfly,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,Zend::zendframework,zendframework/zendskeletonapplication,zendframework/zendframework,Manual replacement of temporary candidate with reviewed canonical/main repository. Metrics are filled only where available from local/public metadata.
+replace_or_add_main_repo,RedHat::centos,centos/centos-dockerfiles,CentOS/duffy,Manual replacement requested by reviewer: CentOS::centos uses CentOS/duffy instead of centos-dockerfiles.
+add_manual_review_keep,Google::reflectable-dart,,google/reflectable.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Google::webkit-inspection-protocol-dart,,google/webkit_inspection_protocol.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Microsoft::directx-toolkit,,microsoft/directxtk,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Google::vector_math-dart,,google/vector_math.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Microsoft::msys2,,msys2/mingw-packages,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Google::webdriver-dart,,google/webdriver.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Intel::intel-bigdata,,intel-bigdata/hibench,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Google::uri-dart,,google/uri.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Google::built-value-dart,,google/built_value.dart,User requested preserving this manual-review project in final table.
+add_manual_review_keep,RedHat::redhatproductsecurity,,redhatproductsecurity/certificates-shipped,User requested preserving this manual-review project in final table.
+add_manual_review_keep,Oracle::hudson,,hudson/hudson-2.x,User requested preserving this manual-review project in final table.

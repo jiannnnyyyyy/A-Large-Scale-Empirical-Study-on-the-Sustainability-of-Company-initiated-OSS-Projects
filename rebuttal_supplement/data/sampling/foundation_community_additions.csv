@@ -1,0 +1,10 @@
+name,company_name,project_group,repo_role,category,category_source,createdAt
+jakartaee/platform,Oracle,Oracle::Jakarta EE,core_impl,cat1,manual_foundation_review,2018-12-19T17:50:42
+eclipse-ee4j/glassfish,Oracle,Oracle::GlassFish,core_impl,cat1,manual_foundation_review,2018-09-15T08:59:52
+apache/netbeans,Oracle,Oracle::NetBeans,core_impl,cat3,manual_foundation_review,2017-09-01T07:00:11
+apache/openoffice,Oracle,Oracle::OpenOffice,core_impl,cat7,manual_foundation_review,2013-11-13T08:00:13
+istio/istio,Google,Google::Istio,core_impl,cat1,manual_foundation_review,2016-11-18T23:57:21
+DPDK/dpdk,Intel,Intel::DPDK,core_impl,cat8,manual_foundation_review,2017-07-05T18:21:43
+cloudfoundry-attic/cf-release,Pivotal,Pivotal::Cloud Foundry,core_impl,cat1,manual_foundation_review,2012-04-11T02:31:56
+goharbor/harbor,VMware,VMware::Harbor,core_impl,cat1,manual_foundation_review,2016-01-28T21:10:28
+quay/quay,RedHat,RedHat::Quay,core_impl,cat1,manual_foundation_review,2019-11-08T17:37:05
