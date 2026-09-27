@@ -4,7 +4,7 @@ This package contains the data tables, scripts, results, and prompts needed to i
 
 # Rebuttal addendum
 
-The temporally valid RQ3 rerun, company-level robustness results, uncertainty intervals, and H4 sensitivity analyses are organized in [`rebuttal_supplement/`](rebuttal_supplement/).
+The temporally valid RQ3 rerun, company-level robustness results, uncertainty intervals, and H4 sensitivity analyses are organized in [`rebuttal_supplement/`](rebuttal_supplement/README.md).
 
 
 ## Structure
