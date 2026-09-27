@@ -2,6 +2,13 @@
 
 This package contains the data tables, scripts, results, and prompts needed to inspect the analyses reported in the `A Large-Scale Empirical Study on the Sustainability of Company-initiated OSS Projects`.
 
+# Rebuttal addendum
+
+The temporally valid RQ3 rerun, company-level robustness results, uncertainty intervals, and H4 sensitivity analyses are organized in [`rebuttal_supplement/`](rebuttal_supplement/).
+
+See the [reviewer-question evidence index](rebuttal_supplement/CLAIM_EVIDENCE_INDEX.md) for exact file locations, definitions, and remaining source limitations.
+
+
 ## Structure
 
 ```text
