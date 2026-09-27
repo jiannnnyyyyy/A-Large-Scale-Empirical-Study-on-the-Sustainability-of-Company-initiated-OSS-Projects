@@ -1,0 +1,3 @@
+scenario,active_projects,inactive_projects,active_rate,source
+corrected_label_policy,402,610,0.39723320158102765,corrected_endpoint
+all_13_listed_successors_counted_active,347,665,0.34288537549407117,author_reported_scenario

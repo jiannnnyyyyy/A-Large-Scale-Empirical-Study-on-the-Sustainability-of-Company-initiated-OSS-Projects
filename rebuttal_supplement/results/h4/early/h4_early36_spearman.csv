@@ -1,0 +1,12 @@
+test,variable,outcome,rho,p_value,n
+spearman,h4_early36_exposure_sum,label_corrected,0.41137786575337243,1.3203657846523843e-42,1012
+spearman,h4_early36_monthly_mean,label_corrected,0.41137786575337243,1.3203657846523843e-42,1012
+spearman,h4_early36_monthly_median,label_corrected,0.33564967145423635,4.526633257960661e-28,1012
+spearman,h4_early36_monthly_std,label_corrected,0.40154840489615523,1.7001230367343002e-40,1012
+spearman,h4_early36_active_month_fraction,label_corrected,0.41420809972108874,3.1624960650198218e-43,1012
+spearman,h4_early36_annual_exposure_mean,label_corrected,0.41137786575337243,1.3203657846523843e-42,1012
+spearman,h4_early36_annual_exposure_median,label_corrected,0.4246018529636647,1.4758830558818804e-45,1012
+spearman,h4_early36_annual_exposure_std,label_corrected,0.3479179114139617,3.612594176066754e-30,1012
+spearman,h4_early36_year1_exposure,label_corrected,0.31041791443825784,4.804682925492656e-24,1012
+spearman,h4_early36_year2_exposure,label_corrected,0.3907846104099298,2.89008005005425e-38,1012
+spearman,h4_early36_year3_exposure,label_corrected,0.4988682776289833,8.642884536838127e-65,1012

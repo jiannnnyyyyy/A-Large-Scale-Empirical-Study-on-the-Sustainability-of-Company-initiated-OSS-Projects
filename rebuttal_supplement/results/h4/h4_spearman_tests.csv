@@ -1,0 +1,3 @@
+method,x,y,statistic,p_value,stars,n
+spearman,log_collaboration_company_total,lifespan_months,0.6063699033339528,1.2240421635569567e-102,***,1012
+spearman,log_collaboration_company_total,survived_2025,0.5264477367848379,3.143269637193739e-73,***,1012

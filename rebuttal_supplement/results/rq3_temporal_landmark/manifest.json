@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "source_column": "label_corrected_78",
+  "endpoint": "user-corrected status, includes 2026 evidence; not pure 2025 commit activity",
+  "cohort": "calendar-complete windows before 2025, no old death-based exclusions",
+  "motivation": "time-invariant project-level category and subcategory as requested",
+  "retention": "only base months 1..L-3, whose forward outcomes finish by L",
+  "static_metadata": "retained from previous experiment; not independently historically timestamped",
+  "missing_months": "zero-filled under complete commit-extraction assumption",
+  "identity": "name-first then artifact homepage; component/fork/sample mappings retained for comparability",
+  "versions": {
+    "pandas": "2.3.3",
+    "numpy": "2.3.4",
+    "sklearn": "1.8.0",
+    "torch": "2.12.0+cu126",
+    "xgboost": "3.3.0"
+  },
+  "inputs": {
+    "labels": {
+      "path": "<PROJECT_ROOT>/analyse1/RQ3/early_landmark_results/final_label_table.csv",
+      "sha256": "a0706c521fd46063bb26015e0ac8437aa5c920cb9358cf40f14dee8f387a9bcb"
+    },
+    "projects": {
+      "path": "<PROJECT_ROOT>/analyse1/H2/2/survival_h2/h2_survival_project_sample_model.csv",
+      "sha256": "5f3dd900eb953664a2133d85728d89ec4503ecb91bf9f3ce667ac4deef7769c8"
+    },
+    "motivation": {
+      "path": "<PROJECT_ROOT>/analyse1/H3/h3_motivation_coding_3class_llm_reviewed.csv",
+      "sha256": "df9baf9406d0b2cc6688cadef37192538690e039423ee20209e96c68e4d0c66d"
+    },
+    "identities": {
+      "path": "<SUPPLEMENT_ROOT>/data/final_project_table.csv",
+      "sha256": "e0702202f99b8c210a66e09e5978e440e6962dfe764ad0544c22182a3a9f5152"
+    },
+    "runner": {
+      "path": "<PROJECT_ROOT>/analyse1/RQ3/rq3_corrected_label_experiment.py",
+      "sha256": "783a116d816481ed5015f36b21014097e01945d7de2d6edcce05dac225e69c62"
+    },
+    "aggregator": {
+      "path": "<PROJECT_ROOT>/analyse1/RQ3/rq3_early_landmark_feature_builder.py",
+      "sha256": "1ead24baebf9cbc6eb64f9d9669925bea3a17b60932c3fb68a010ee15a560df6"
+    },
+    "models": {
+      "path": "<PROJECT_ROOT>/analyse1/RQ3/1/rq3_project_level_modeling.py",
+      "sha256": "cb610c6f73fb71085f8540b64159627d62b931eb4419302258a3128ae3d756a0"
+    }
+  },
+  "random_seed": 42,
+  "folds": 5,
+  "models": [
+    "dummy",
+    "logreg",
+    "rf",
+    "extratrees",
+    "histgb",
+    "xgboost",
+    "deep_resmlp",
+    "deep_attentive_mlp",
+    "deep_fttransformer"
+  ],
+  "inner_validation": "stratified 20%; preprocessing/class weights fitted on inner training only",
+  "probabilities": "uncalibrated, threshold=0.5; pr_auc column stores average precision"
+}
