@@ -1,0 +1,4 @@
+metric,count,denominator,rate,source
+commit_inactive_with_maintenance_signal,63,1012,0.06225296442687747,author_reported_aggregate
+commit_inactive_with_maintenance_signal,63,678,0.09292035398230089,author_reported_aggregate
+strictly_reclassified_by_maintenance,9,678,0.01327433628318584,author_reported_aggregate

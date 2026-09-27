@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "metric_rows": 54,
+  "fold_metric_rows": 270,
+  "oof_rows": 54648,
+  "original_feature_columns": 47,
+  "changed_labels_vs_previous_model": 86,
+  "checks": [
+    "unchanged source hashes",
+    "complete one-to-one label alignment",
+    "all OOF metrics independently recomputed",
+    "no duplicate predictions",
+    "company-disjoint outer folds",
+    "identical folds across windows",
+    "no label-evidence predictors",
+    "motivation included"
+  ],
+  "temporal_unit_tests": "python -m unittest test_rq3_corrected_label_experiment -v: 3 passed"
+}

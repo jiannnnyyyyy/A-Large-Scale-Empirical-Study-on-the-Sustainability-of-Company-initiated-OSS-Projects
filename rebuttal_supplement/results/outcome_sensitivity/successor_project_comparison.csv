@@ -1,0 +1,14 @@
+name,label_corrected_78,successor_supplied_by_user,last_commit_supplied_by_user
+apple/cups,active,OpenPrinting/cups,2026-09-23
+google/exoplayer,active,androidx/media,2026-09-08
+google/libcxx,active,llvm/llvm-project,2026-09-24
+mono/mono,active,dotnet/runtime,2026-09-24
+dotnet/corert,active,dotnet/runtime,2026-09-24
+google/certificate-transparency,active,google/certificate-transparency-go,2026-09-21
+google/gcm,inactive,firebase/firebase-android-sdk,2026-09-23
+hudson/hudson-2.x,active,jenkinsci/jenkins,2026-09-23
+google/universal-dash-transmuxer,active,shaka-project/shaka-packager,2026-08-21
+intel/intel-vaapi-driver,inactive,intel/media-driver,2026-09-24
+microsoft/cntk,active,microsoft/onnxruntime,2026-09-24
+gametechdev/intel-texture-works-plugin,inactive,microsoft/DirectXTex,2026-09-22
+google/pepper.js,inactive,emscripten-core/emscripten,2026-09-24
