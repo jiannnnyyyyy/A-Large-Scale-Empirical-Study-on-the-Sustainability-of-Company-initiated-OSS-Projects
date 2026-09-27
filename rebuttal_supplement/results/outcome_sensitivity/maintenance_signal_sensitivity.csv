@@ -1,4 +1,0 @@
-definition,active_projects,inactive_projects,active_rate,source
-commit_only,334,678,0.3300395256916996,author_reported_aggregate
-ten_event_maintenance,344,668,0.33992094861660077,author_reported_aggregate
-any_additional_maintenance_signal,397,615,0.3922924901185771,author_reported_aggregate

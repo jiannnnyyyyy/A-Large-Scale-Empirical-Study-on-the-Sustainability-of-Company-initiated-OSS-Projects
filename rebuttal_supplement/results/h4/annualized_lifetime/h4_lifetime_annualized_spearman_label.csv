@@ -1,9 +1,0 @@
-variable,outcome,rho,p_value,n
-collaboration_company_total,label_corrected,0.5386798195017966,3.150698004459276e-77,1012
-lifetime_collaborating_companies_per_year,label_corrected,0.16336421234618434,1.7354006898353708e-07,1012
-lifetime_collaborating_companies_per_calendar_year,label_corrected,0.20316213779939282,6.885029191115285e-11,1012
-lifetime_enterprise_only_total,label_corrected,0.5386798195017966,3.150698004459276e-77,1012
-lifetime_enterprise_only_per_year,label_corrected,0.3722613831804078,1.2886010232893841e-34,1012
-lifetime_enterprise_only_per_calendar_year,label_corrected,0.39053046717838324,3.2552266412606316e-38,1012
-log_lifetime_collaborating_companies_per_year,label_corrected,0.16335730296353596,1.737503324159818e-07,1012
-log_lifetime_enterprise_only_per_year,label_corrected,0.3722648757252581,1.2866262749945239e-34,1012

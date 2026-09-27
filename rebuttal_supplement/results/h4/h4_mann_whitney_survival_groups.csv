@@ -1,2 +1,0 @@
-test,variable,group_variable,alternative,u_statistic,p_value,stars,survived_n,non_survived_n,survived_mean,non_survived_mean,survived_median,non_survived_median,survived_p25,survived_p75,non_survived_p25,non_survived_p75,median_difference,common_language_effect,rank_biserial
-mann_whitney_u,log_collaboration_company_total,survived_2025,two-sided,185502.0,6.81968459951188e-63,***,334,678,2.601609940656166,1.0137098283569355,2.3978952727983707,0.6931471805599453,1.6094379124341003,3.54063793648368,0.0,1.3862943611198906,1.7047480922384253,0.8191669757829474,0.6383339515658948
